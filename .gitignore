@@ -1,0 +1,8 @@
+desktop.ini
+Thumbs.db
+*.avif
+.DS_Store
+
+# Video files are too large for GitHub (host on CDN/cloud storage instead)
+*.mp4
+*.webm
