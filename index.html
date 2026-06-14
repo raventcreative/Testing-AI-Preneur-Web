@@ -3,8 +3,12 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-<title>AI Preneur - Bangun Sistem Marketing Berbasis AI</title>
-<meta name="description" content="Program AI pertama yang dirancang khusus untuk entrepreneur, marketer, dan kreator yang ingin tumbuh lebih cepat dengan teknologi."/>
+<title>AI Preneur - Inkubator AI &amp; Content Creation #1 di Indonesia</title>
+<meta name="description" content="AI Preneur bersama Freddie Kashawan: inkubator AI dan content creation #1 di Indonesia. Belajar bangun konten, sistem marketing, dan penghasilan dengan AI - dari nol, tanpa latar belakang teknis."/>
+<meta property="og:title" content="AI Preneur - Inkubator AI &amp; Content Creation #1 di Indonesia"/>
+<meta property="og:description" content="Belajar bangun konten dan penghasilan berbasis AI cukup 2 jam sehari bersama Freddie Kashawan."/>
+<meta property="og:image" content="COVER%20FK.png"/>
+<meta property="og:type" content="website"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
@@ -286,8 +290,56 @@ h3{font-size:clamp(1rem,1.8vw,1.3rem)}
 .footer-links a:hover{color:var(--white)}
 .footer-copy{text-align:center;color:var(--muted2);font-size:.8rem;border-top:1px solid rgba(255,255,255,.05);padding-top:22px}
 
+/* ===================== HERO STATS ===================== */
+.hero-stats{display:flex;justify-content:center;gap:48px;flex-wrap:wrap;margin-top:3.2rem}
+.hero-stat{text-align:center}
+.hero-stat .num{font-family:var(--font-h);font-size:clamp(1.6rem,3vw,2.2rem);font-weight:800;background:linear-gradient(90deg,var(--blue),var(--cyan));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1}
+.hero-stat .lbl{font-size:.8rem;color:var(--muted);margin-top:6px;letter-spacing:.03em}
+.hero-play-cap{font-size:.82rem;color:var(--cyan);margin-top:14px;font-weight:600;letter-spacing:.04em}
+.hero-play-cap i{margin-right:6px}
+
+/* ===================== POSITIONING BAND ===================== */
+.posband{position:relative;text-align:center;padding:78px 0;overflow:hidden}
+.posband .eyebrow{font-size:.8rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--cyan);margin-bottom:1rem;display:block}
+.posband h2{max-width:880px;margin:0 auto 1.2rem;font-size:clamp(1.9rem,4.2vw,3rem)}
+.posband .no1{display:inline-block;font-family:var(--font-h);font-weight:800;background:linear-gradient(90deg,var(--blue),var(--cyan));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.posband p{max-width:620px;margin:0 auto 2rem;color:var(--muted);line-height:1.8;font-size:1.02rem}
+
+/* ===================== MENTOR ===================== */
+.mentor-grid{display:grid;grid-template-columns:0.85fr 1.15fr;gap:60px;align-items:center}
+.mentor-img-wrap{position:relative}
+.mentor-img-wrap img{width:100%;border-radius:24px;border:1px solid rgba(0,170,255,.22);box-shadow:0 0 60px rgba(0,170,255,.18),0 0 110px rgba(124,58,237,.08)}
+.mentor-img-ph{aspect-ratio:4/5;background:linear-gradient(135deg,#0a0a20,#0d1535);border-radius:24px;display:flex;align-items:center;justify-content:center;color:var(--muted)}
+.mentor-name{font-family:var(--font-h);font-size:1.7rem;font-weight:800;margin:.4rem 0 .2rem}
+.mentor-role{color:var(--cyan);font-size:.92rem;font-weight:600;margin-bottom:1.2rem}
+.mentor-body p{color:var(--muted);line-height:1.8;font-size:.96rem;margin-bottom:1.4rem}
+.mentor-creds{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:1.4rem}
+.mentor-cred{display:flex;align-items:flex-start;gap:12px;padding:14px 16px;background:var(--card);border:1px solid var(--border);border-radius:var(--radius-sm);transition:var(--tr)}
+.mentor-cred:hover{border-color:var(--border-h);transform:translateY(-3px)}
+.mentor-cred i{color:var(--blue);font-size:1.05rem;margin-top:2px}
+.mentor-cred span{font-size:.86rem;color:rgba(255,255,255,.82);line-height:1.5}
+
+/* ===================== TOOLS / CREDIBILITY STRIP ===================== */
+.tools-strip{text-align:center}
+.tools-strip .lead{color:var(--muted);font-size:.9rem;letter-spacing:.06em;text-transform:uppercase;margin-bottom:2rem;font-weight:600}
+.tools-logos{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;max-width:920px;margin:0 auto}
+.tool-logo{aspect-ratio:1.6;background:var(--card);border:1px solid var(--border);border-radius:var(--radius-sm);display:flex;align-items:center;justify-content:center;padding:18px;transition:var(--tr)}
+.tool-logo:hover{border-color:var(--border-h);box-shadow:0 0 24px rgba(0,170,255,.18);transform:translateY(-4px)}
+.tool-logo img{max-width:100%;max-height:54px;object-fit:contain;filter:grayscale(1) brightness(1.4);opacity:.7;transition:var(--tr)}
+.tool-logo:hover img{filter:none;opacity:1}
+
+/* ===================== GUARANTEE / RISK REVERSAL ===================== */
+.guarantee-card{max-width:760px;margin:0 auto;background:linear-gradient(160deg,#101428 0%,#0a0d20 100%);border:1px solid rgba(0,170,255,.25);border-radius:24px;padding:48px 44px;text-align:center;box-shadow:0 0 70px rgba(0,170,255,.1)}
+.guarantee-icon{width:78px;height:78px;border-radius:50%;background:rgba(0,170,255,.12);border:1.5px solid rgba(0,170,255,.35);display:flex;align-items:center;justify-content:center;font-size:2rem;color:var(--cyan);margin:0 auto 1.4rem}
+.guarantee-card h2{margin-bottom:1rem}
+.guarantee-card p{color:var(--muted);line-height:1.8;max-width:560px;margin:0 auto 1.6rem}
+.guarantee-points{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;margin-top:1.4rem}
+.guarantee-point{display:flex;align-items:center;gap:9px;font-size:.9rem;color:rgba(255,255,255,.85);font-weight:500}
+.guarantee-point i{color:var(--cyan)}
+
 /* ===================== RESPONSIVE ===================== */
 @media(max-width:1024px){
+  .tools-logos{grid-template-columns:repeat(4,1fr)}
   .out-grid{grid-template-columns:repeat(2,1fr)}
   .demo-grid{grid-template-columns:repeat(2,1fr)}
   .testi-video-grid{grid-template-columns:repeat(3,1fr)}
@@ -311,10 +363,18 @@ h3{font-size:clamp(1rem,1.8vw,1.3rem)}
   .bonus-grid{grid-template-columns:1fr}
   .checkout-card{padding:32px 20px}
   .footer-inner{flex-direction:column}
+  .mentor-grid{grid-template-columns:1fr;gap:32px}
+  .mentor-img-wrap{max-width:340px;margin:0 auto}
+  .hero-stats{gap:28px}
+  .tools-logos{grid-template-columns:repeat(3,1fr)}
+  .guarantee-card{padding:34px 22px}
+  .guarantee-points{gap:16px}
 }
 @media(max-width:480px){
   .demo-grid{grid-template-columns:1fr}
   .testi-video-grid{grid-template-columns:repeat(2,1fr)}
+  .mentor-creds{grid-template-columns:1fr}
+  .tools-logos{grid-template-columns:repeat(2,1fr)}
 }
 </style>
 </head>
@@ -324,6 +384,7 @@ h3{font-size:clamp(1rem,1.8vw,1.3rem)}
 <div class="mnav" id="mnav">
   <button class="mnav-close" onclick="closeMnav()"><i class="fas fa-times"></i></button>
   <a href="#tentang" onclick="closeMnav()">Tentang</a>
+  <a href="#mentor" onclick="closeMnav()">Mentor</a>
   <a href="#kurikulum" onclick="closeMnav()">Kurikulum</a>
   <a href="#testimoni" onclick="closeMnav()">Testimoni</a>
   <a href="#faq" onclick="closeMnav()">FAQ</a>
@@ -346,6 +407,7 @@ h3{font-size:clamp(1rem,1.8vw,1.3rem)}
     <img src="BLACK%20-%20LOGO%20AI%20PRENEUR%20-%20NO%20COM.png" alt="AI Preneur" class="nav-logo-img"/>
     <ul class="nav-links">
       <li><a href="#tentang">Tentang</a></li>
+      <li><a href="#mentor">Mentor</a></li>
       <li><a href="#kurikulum">Kurikulum</a></li>
       <li><a href="#testimoni">Testimoni</a></li>
       <li><a href="#faq">FAQ</a></li>
@@ -366,26 +428,50 @@ h3{font-size:clamp(1rem,1.8vw,1.3rem)}
     <div class="hero-inner">
       <div class="hero-badge" data-aos="fade-down">
         <span class="dot"></span>
-        Platform Edukasi AI #1 untuk Bisnis &amp; Marketing
+        Inkubator AI &amp; Content Creation #1 di Indonesia
       </div>
       <h1 data-aos="fade-up" data-aos-delay="80">
-        Bangun Sistem <span class="gold">Marketing Berbasis AI</span><br>yang Bekerja Bahkan Saat Kamu Istirahat
+        Bangun Penghasilan dari <span class="gold">Konten Berbasis AI</span><br>Cukup 2 Jam Sehari
       </h1>
       <p class="hero-sub" data-aos="fade-up" data-aos-delay="160">
-        Program belajar AI yang dirancang khusus untuk entrepreneur, marketer, kreator konten, dan pemilik bisnis yang ingin tumbuh lebih cepat, lebih cerdas, dan lebih efisien dengan teknologi.
+        AI Preneur adalah inkubator AI dan content creation yang membimbingmu dari nol sampai bisa memproduksi konten, membangun sistem marketing, dan menghasilkan &mdash; tanpa tim besar, tanpa latar belakang teknis.
       </p>
       <div class="hero-ctas" data-aos="fade-up" data-aos-delay="240">
         <a href="#daftar" class="btn btn-primary"><i class="fas fa-rocket"></i> Daftar Sekarang</a>
         <a href="#kurikulum" class="btn btn-ghost">Lihat Kurikulumnya <i class="fas fa-arrow-down"></i></a>
       </div>
-      <div class=”hero-visual” data-aos=”fade-up” data-aos-delay=”320”>
-        <img src=”COVER%20FK.png” alt=”AI Preneur - Program AI Marketer”
-          onerror=”this.style.display='none';this.nextElementSibling.style.display='flex'”/>
-        <div style=”display:none;aspect-ratio:16/9;background:linear-gradient(135deg,#0a0a20,#0d1535);border-radius:18px;align-items:center;justify-content:center;border:1px solid rgba(0,170,255,.2)”>
-          <span style=”color:var(--muted);font-size:.9rem”>AI Preneur</span>
+      <div class="hero-visual" data-aos="fade-up" data-aos-delay="320">
+        <img src="COVER%20FK.png" alt="AI Preneur - Apa Itu AI Marketer Inkubator"
+          onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+        <div style="display:none;aspect-ratio:16/9;background:linear-gradient(135deg,#0a0a20,#0d1535);border-radius:18px;align-items:center;justify-content:center;border:1px solid rgba(0,170,255,.2)">
+          <span style="color:var(--muted);font-size:.9rem">AI Preneur</span>
+        </div>
+        <div class="play-overlay" onclick="openModal()" style="cursor:pointer">
+          <div class="play-btn"><i class="fas fa-play"></i></div>
         </div>
       </div>
+      <div class="hero-play-cap" data-aos="fade-up" data-aos-delay="360">
+        <i class="fas fa-circle-play"></i> Klik tombol play &mdash; tonton dulu apa itu AI Marketer Inkubator
+      </div>
+      <div class="hero-stats" data-aos="fade-up" data-aos-delay="420">
+        <div class="hero-stat"><div class="num">2.000+</div><div class="lbl">Peserta Tergabung</div></div>
+        <div class="hero-stat"><div class="num">100+</div><div class="lbl">Modul AI Praktis</div></div>
+        <div class="hero-stat"><div class="num">6 Fase</div><div class="lbl">Sistem Belajar</div></div>
+        <div class="hero-stat"><div class="num">Lifetime</div><div class="lbl">Akses Selamanya</div></div>
+      </div>
     </div>
+  </div>
+</section>
+
+<!-- ===== POSITIONING BAND ===== -->
+<section class="posband section-alt">
+  <div class="grid-bg"></div>
+  <div class="blob blob-c" style="width:460px;height:460px;top:50%;left:50%;opacity:.18;transform:translate(-50%,-50%)"></div>
+  <div class="container" style="position:relative;z-index:1">
+    <span class="eyebrow" data-aos="fade-up">Inkubator AI &amp; Content Creation</span>
+    <h2 data-aos="fade-up" data-aos-delay="80">Inkubator AI &amp; Content Creation <span class="no1">No #1 di Indonesia</span></h2>
+    <p data-aos="fade-up" data-aos-delay="160">Bukan sekadar kelas online. AI Preneur adalah ekosistem belajar terbimbing &mdash; lengkap dengan sistem, template, bonus, dan komunitas &mdash; supaya kamu benar-benar eksekusi, bukan cuma menonton.</p>
+    <a href="#daftar" class="btn btn-gold" data-aos="fade-up" data-aos-delay="220"><i class="fas fa-bolt"></i> Mulai Sekarang</a>
   </div>
 </section>
 
@@ -397,15 +483,15 @@ h3{font-size:clamp(1rem,1.8vw,1.3rem)}
       <h2 style="font-size:1.5rem">Ini Bukan Masa Depan. <span class="gold">Ini Sekarang.</span></h2>
       <p>Konten video ini dibuat sepenuhnya menggunakan AI &mdash; tanpa kamera, tanpa aktor, tanpa studio.</p>
     </div>
-    <div class=”ai-gen-video” data-aos=”fade-up” data-aos-delay=”100”>
-      <div class=”ai-gen-item”>
-        <img src=”film%20generate%202.png” alt=”AI Video Generation”/>
+    <div class="ai-gen-video" data-aos="fade-up" data-aos-delay="100">
+      <div class="ai-gen-item">
+        <img src="film%20generate%202.png" alt="AI Video Generation"/>
       </div>
-      <div class=”ai-gen-item”>
-        <img src=”film%20generate%201.png” alt=”AI Film Generation”/>
+      <div class="ai-gen-item">
+        <img src="film%20generate%201.png" alt="AI Film Generation"/>
       </div>
-      <div class=”ai-gen-item”>
-        <img src=”ugc%20marketing%201.png” alt=”AI UGC Marketing”/>
+      <div class="ai-gen-item">
+        <img src="ugc%20marketing%201.png" alt="AI UGC Marketing"/>
       </div>
     </div>
   </div>
@@ -486,6 +572,32 @@ h3{font-size:clamp(1rem,1.8vw,1.3rem)}
         <div class="out-card-body">
           <h3>Keunggulan Bisnis yang Nyata</h3>
           <p>Ubah pengetahuan AI menjadi keunggulan kompetitif yang konkret &mdash; baik kamu membangun brand, menjalankan iklan, atau mengembangkan layanan.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MENTOR ===== -->
+<section class="section" id="mentor">
+  <div class="grid-bg"></div>
+  <div class="blob blob-p" style="width:440px;height:440px;top:30%;right:-90px;opacity:.22"></div>
+  <div class="container">
+    <div class="mentor-grid">
+      <div class="mentor-img-wrap" data-aos="fade-right">
+        <img src="mentor%20fk.png" alt="Freddie Kashawan - Mentor AI Preneur"
+          onerror="this.parentElement.innerHTML='<div class=\'mentor-img-ph\'><i class=\'fas fa-user-tie\' style=\'font-size:3rem;color:var(--blue);opacity:.4\'></i></div>'"/>
+      </div>
+      <div class="mentor-body" data-aos="fade-left" data-aos-delay="100">
+        <div class="section-label">Belajar Langsung dari Mentornya</div>
+        <div class="mentor-name">Freddie Kashawan</div>
+        <div class="mentor-role">Founder AI Preneur &middot; Praktisi AI &amp; Content Marketing</div>
+        <p>Freddie membangun AI Preneur dari pengalaman nyata membangun konten dan sistem marketing berbasis AI &mdash; bukan dari teori. Pendekatannya sederhana: ajarkan apa yang benar-benar dipakai, dengan langkah yang bisa langsung kamu eksekusi mulai hari pertama.</p>
+        <div class="mentor-creds">
+          <div class="mentor-cred"><i class="fas fa-circle-check"></i><span>Praktisi AI content creation &amp; marketing</span></div>
+          <div class="mentor-cred"><i class="fas fa-circle-check"></i><span>Membimbing ribuan peserta di seluruh Indonesia</span></div>
+          <div class="mentor-cred"><i class="fas fa-circle-check"></i><span>Sistem belajar terstruktur 6 fase</span></div>
+          <div class="mentor-cred"><i class="fas fa-circle-check"></i><span>Fokus eksekusi &amp; hasil bisnis nyata</span></div>
         </div>
       </div>
     </div>
@@ -753,6 +865,32 @@ h3{font-size:clamp(1rem,1.8vw,1.3rem)}
   </div>
 </section>
 
+<!-- ===== TOOLS / CREDIBILITY STRIP ===== -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="tc" data-aos="fade-up">
+      <div class="section-label">Tools Kelas Dunia</div>
+      <h2>Alat AI yang Akan Kamu <span class="gold">Kuasai</span></h2>
+      <div class="divider"></div>
+    </div>
+    <div class="tools-strip" style="margin-top:2.8rem">
+      <p class="lead" data-aos="fade-up">Satu sistem, semua alat AI terbaik &mdash; terintegrasi dalam workflow nyata</p>
+      <div class="tools-logos" data-aos="fade-up" data-aos-delay="80">
+        <div class="tool-logo"><img src="asset/logo/ai%201.png" alt="AI Tool" onerror="this.parentElement.style.display='none'"/></div>
+        <div class="tool-logo"><img src="asset/logo/ai%202.png" alt="AI Tool" onerror="this.parentElement.style.display='none'"/></div>
+        <div class="tool-logo"><img src="asset/logo/ai%203.png" alt="AI Tool" onerror="this.parentElement.style.display='none'"/></div>
+        <div class="tool-logo"><img src="asset/logo/ai%204.png" alt="AI Tool" onerror="this.parentElement.style.display='none'"/></div>
+        <div class="tool-logo"><img src="asset/logo/ai%205.png" alt="AI Tool" onerror="this.parentElement.style.display='none'"/></div>
+        <div class="tool-logo"><img src="asset/logo/ai%206.png" alt="AI Tool" onerror="this.parentElement.style.display='none'"/></div>
+        <div class="tool-logo"><img src="asset/logo/ai%207.png" alt="AI Tool" onerror="this.parentElement.style.display='none'"/></div>
+        <div class="tool-logo"><img src="asset/logo/ai%208.png" alt="AI Tool" onerror="this.parentElement.style.display='none'"/></div>
+        <div class="tool-logo"><img src="asset/logo/ai%209.png" alt="AI Tool" onerror="this.parentElement.style.display='none'"/></div>
+        <div class="tool-logo"><img src="asset/logo/ai%2010.png" alt="AI Tool" onerror="this.parentElement.style.display='none'"/></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ===== BONUS ===== -->
 <section class="section section-alt">
   <div class="container">
@@ -878,6 +1016,26 @@ h3{font-size:clamp(1rem,1.8vw,1.3rem)}
           <h3>Selalu Diperbarui Mengikuti Perkembangan AI</h3>
           <p>Dunia AI bergerak cepat. AI Preneur terus mengikutinya &mdash; sehingga kamu selalu punya akses ke pengetahuan yang terkini, relevan, dan bisa langsung diterapkan.</p>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GUARANTEE / RISK REVERSAL ===== -->
+<section class="section">
+  <div class="grid-bg"></div>
+  <div class="blob blob-c" style="width:420px;height:420px;top:40%;left:8%;opacity:.2"></div>
+  <div class="container">
+    <div class="guarantee-card" data-aos="fade-up">
+      <div class="guarantee-icon"><i class="fas fa-shield-heart"></i></div>
+      <div class="section-label">Tenang Saja</div>
+      <h2>Tidak Perlu Takut <span class="gold">Apa Pun</span></h2>
+      <p>Kamu tidak butuh latar belakang teknis, tidak butuh alat mahal, dan tidak akan ditinggal sendirian. Semua dijelaskan langkah demi langkah, dengan template dan pendampingan &mdash; supaya kamu bisa langsung eksekusi sejak hari pertama.</p>
+      <div class="guarantee-points">
+        <div class="guarantee-point"><i class="fas fa-circle-check"></i> Cocok untuk pemula total</div>
+        <div class="guarantee-point"><i class="fas fa-circle-check"></i> Akses lifetime &amp; update gratis</div>
+        <div class="guarantee-point"><i class="fas fa-circle-check"></i> Belajar sesuai kecepatanmu</div>
+        <div class="guarantee-point"><i class="fas fa-circle-check"></i> Didampingi sampai bisa</div>
       </div>
     </div>
   </div>
